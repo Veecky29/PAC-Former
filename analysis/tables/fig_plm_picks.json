@@ -1,0 +1,35 @@
+{
+  "ETTh2": {
+    "v1": "HUFL",
+    "v1_relchg": 0.6010618805885315,
+    "v2": "OT",
+    "v2_relchg": 0.501934289932251,
+    "relchg_median": 0.3779199719429016,
+    "relchg_min": 0.11517220735549927,
+    "relchg_max": 0.6010618805885315,
+    "n_flat_vars": 0,
+    "window_start": 12816
+  },
+  "Weather": {
+    "v1": "sh (g/kg)",
+    "v1_relchg": 0.6270142793655396,
+    "v2": "OT",
+    "v2_relchg": 0.15255048871040344,
+    "relchg_median": 0.37930533289909363,
+    "relchg_min": 0.1306907683610916,
+    "relchg_max": 0.6270142793655396,
+    "n_flat_vars": 0,
+    "window_start": 47283
+  },
+  "Electricity": {
+    "v1": "128",
+    "v1_relchg": 0.5311641693115234,
+    "v2": "OT",
+    "v2_relchg": 0.24197269976139069,
+    "relchg_median": 0.11407466977834702,
+    "relchg_min": 0.03234700858592987,
+    "relchg_max": 0.5311641693115234,
+    "n_flat_vars": 1,
+    "window_start": 23530
+  }
+}
