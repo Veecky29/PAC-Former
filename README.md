@@ -2,7 +2,7 @@
 
 **PAC-Former: Statistics-Conditioned Channel Attention with Local Temporal Filtering for Multivariate Time Series Forecasting**
 
-Official PyTorch implementation, configurations, logs and result files for the PAC-Former paper (manuscript under review).
+Official PyTorch implementation, configurations, logs and result files for the PAC-Former paper.
 
 <p align="center">
   <img src="figures/architecture.png" alt="PAC-Former architecture" width="900">
